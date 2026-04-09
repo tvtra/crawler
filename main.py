@@ -29,3 +29,4 @@ input("Press Enter to exit...")
 # sleep(10)
 
 browser.close()
+
